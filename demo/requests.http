@@ -1,0 +1,16 @@
+### Create
+POST http://localhost:8080/api/patients
+Content-Type: application/json
+
+{
+  "firstName": "Daniel",
+  "lastName": "Schneider",
+  "dob": "2025-09-24",
+  "insuranceId": "INS-2025"
+}
+
+### List all
+GET http://localhost:8080/api/patients
+
+### Search
+GET http://localhost:8080/api/patients?q=sch
